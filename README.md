@@ -16,6 +16,8 @@ Classifies SMS messages as spam or ham using Bag of Words and Naive Bayes.
 | Spam recall | 0.92 |
 | Baseline (always "ham") | 86.6% |
 
+## Confusion matrix
+![Confusion matrix](confusion_matrix.png)
 Confusion matrix: 137 spam caught, 12 missed, 2 good messages wrongly flagged.
 
 ## Error analysis
