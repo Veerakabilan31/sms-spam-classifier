@@ -18,6 +18,11 @@ Classifies SMS messages as spam or ham using Bag of Words and Naive Bayes.
 
 Confusion matrix: 137 spam caught, 12 missed, 2 good messages wrongly flagged.
 
+## Error analysis
+- Missed spam looked like casual chat ("Hi babe its Jordan...") with no typical spam words
+- Bag of Words counts words but cannot understand meaning or context
+
+
 ## Key lessons
 - Accuracy alone is misleading on imbalanced data, so I compared against a baseline
 - Precision and recall show different kinds of mistakes
